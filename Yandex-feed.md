@@ -1,0 +1,1 @@
+https://www.webasyst.ru/store/plugin/shop/yandexmarket/
